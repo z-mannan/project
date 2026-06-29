@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mannan - Web Developer & Student</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      .tap-web {
+        position: absolute;
+        width: 72px;
+        height: 72px;
+        pointer-events: none;
+        transform: translate(-50%, -50%) scale(0.9);
+        animation: web-pop 0.5s ease-out forwards;
+        filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.18));
+        z-index: 9999;
+      }
+
+      .tap-web svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      @keyframes web-pop {
+        0% {
+          opacity: 1;
+          transform: translate(-50%, -50%) scale(0.9);
+        }
+        100% {
+          opacity: 0;
+          transform: translate(-50%, -50%) scale(1.15);
+        }
+      }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Mannan</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Mannan</span></h1>
+                <p class="subtitle">Web Developer & Student | Class 9 | Army Public School</p>
+                <p class="description">Passionate about creating beautiful and functional websites while pursuing my education</p>
+                <div class="cta-buttons">
+                    <a href="#about" class="btn btn-primary">Learn More</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="file:///c:/Users/mannan/Pictures/22607e51-c780-495d-abd7-6df92e8618e5.jpg" alt="Mannan">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm Mannan, a passionate web developer from Karachi, Pakistan. Currently studying in Class 9 at Army Public School, I'm dedicated to learning and building amazing web experiences.
+                    </p>
+                    <p>
+                        With a keen interest in web development, I'm constantly exploring new technologies and improving my skills. When I'm not coding, you'll find me playing badminton or football!
+                    </p>
+                </div>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h3>📍 Location</h3>
+                        <p>Tariq Road, Karachi, Pakistan</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🎓 Education</h3>
+                        <p>Class 9, Army Public School</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>💻 Profession</h3>
+                        <p>Web Developer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="interests">
+        <div class="container">
+            <h2>My Interests</h2>
+            <div class="interests-grid">
+                <div class="interest-card">
+                    <div class="icon">🏸</div>
+                    <h3>Badminton</h3>
+                    <p>I love playing badminton and enjoy the competitive spirit of the game.</p>
+                </div>
+                <div class="interest-card">
+                    <div class="icon">⚽</div>
+                    <h3>Football</h3>
+                    <p>Football is my passion! I enjoy playing and being part of a team.</p>
+                </div>
+                <div class="interest-card">
+                    <div class="icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>I'm passionate about creating beautiful, responsive, and user-friendly websites.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="contact-text">Feel free to reach out to me for any inquiries or opportunities!</p>
+            <div class="contact-links">
+                <a href="mailto:mannanimran2010@gmail.com" class="contact-link">📧 Email Me</a>
+                <a href="tel:03427383612" class="contact-link">📱 Call Me</a>
+                <a href="https://www.instagram.com/sus_entity" class="contact-link">📸 Instagram</a>
+                <a href="https://www.linkedin.com/in/yourprofile" class="contact-link">💼 LinkedIn</a>
+                <a href="https://github.com/yourprofile" class="contact-link">🐙 GitHub</a>
+            </div>
+            <p class="contact-note">Note: Update the contact links with your actual email and social media profiles!</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Mannan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+      const webSvg = `
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <filter id="glow">
+              <feDropShadow dx="0" dy="0" stdDeviation="1.5" flood-color="#fff" flood-opacity="0.65" />
+            </filter>
+          </defs>
+          <g stroke="#fff" stroke-width="2" fill="none" filter="url(#glow)">
+            <circle cx="50" cy="50" r="16" />
+            <circle cx="50" cy="50" r="28" />
+            <circle cx="50" cy="50" r="40" />
+            <line x1="50" y1="10" x2="50" y2="90" />
+            <line x1="10" y1="50" x2="90" y2="50" />
+            <line x1="20" y1="20" x2="80" y2="80" />
+            <line x1="80" y1="20" x2="20" y2="80" />
+          </g>
+        </svg>
+      `;
+
+      function createTapWeb(event) {
+        const tap = document.createElement('div');
+        tap.className = 'tap-web';
+        tap.style.left = `${event.pageX}px`;
+        tap.style.top = `${event.pageY}px`;
+        tap.innerHTML = webSvg;
+        document.body.appendChild(tap);
+        tap.addEventListener('animationend', () => tap.remove(), { once: true });
+      }
+
+      document.addEventListener('pointerdown', createTapWeb, { passive: true });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
