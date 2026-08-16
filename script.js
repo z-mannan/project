@@ -1,4 +1,4 @@
-// ===== Smooth Scrolling for Navigation Links =====
+
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -11,8 +11,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         }
     });
 });
-
-// ===== Add Scroll Animation to Elements =====
+ 
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -100px 0px'
@@ -33,8 +32,6 @@ document.querySelectorAll('.info-card, .interest-card, .about-text').forEach(el 
     observer.observe(el);
 });
 
-// ===== Mobile Menu Toggle (Optional Enhancement) =====
-// Add this if you want to add a hamburger menu for mobile in the future
 
 // ===== Contact Form Validation (Optional) =====
 // You can add form validation here when you create a contact form
