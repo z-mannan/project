@@ -466,22 +466,22 @@ body {
   left: 0;
   width: 100vw;
   height: 100vh;
-  pointer-events: none; /* Isse website ke baqi buttons par click karne mein masla nahi hoga */
-  z-index: 9999; /* Yeh sabse upar dikhega */
+  pointer-events: none;
+  z-index: 9999; 
 }
 
 .spider-web-tap {
   position: absolute;
-  width: 60px;  /* Jale ka size */
+  width: 60px; 
   height: 60px;
-  background-image: url('https://img.icons8.com/ios-filled/100/ffffff/spider-web.png'); /* Aap apni kisi bhi web PNG ka link daal sakte hain */
+  background-image: url('https://img.icons8.com/ios-filled/100/ffffff/spider-web.png'); 
   background-size: contain;
   background-repeat: no-repeat;
   transform: translate(-50%, -50%) scale(0);
   animation: webPop 0.5s ease-out forwards;
 }
 
-/* Tap karne par jala barha hoga aur fade-out ho jayega */
+
 @keyframes webPop {
   0% {
     transform: translate(-50%, -50%) scale(0.3);
